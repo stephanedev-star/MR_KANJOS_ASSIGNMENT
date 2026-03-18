@@ -1,0 +1,101 @@
+/* General layout */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #2a2a72, #009ffd);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container styling */
+.login-container {
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+    width: 320px;
+    text-align: center;
+}
+
+/* Headline */
+.login-container h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input groups */
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+/* Submit button */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0077cc;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #005fa3;
+}
+
+/* Feedback message */
+.feedback {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #d00;
+}
+/* Ensure html & body fill the full screen */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/* Center everything inside body */
+body {
+    display: flex;                /* Flex layout */
+    justify-content: center;      /* Center horizontally */
+    align-items: center;          /* Center vertically */
+    background: linear-gradient(135deg, #2a2a72, #009ffd);
+    font-family: Arial, sans-serif;
+}
+
+/* The login card */
+.login-container {
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+    width: 320px;
+    text-align: center;
+}
+
+
+
+
+
+
